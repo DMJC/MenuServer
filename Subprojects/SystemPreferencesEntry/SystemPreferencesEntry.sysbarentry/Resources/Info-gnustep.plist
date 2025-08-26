@@ -1,9 +1,0 @@
-{
-    Authors = (
-    );
-    BundleName = SystemPreferencesEntry;
-    NOTE = "Automatically generated, do not edit!";
-    NSExecutable = SystemPreferencesEntry;
-    NSMainNibFile = "";
-    NSPrincipalClass = SystemPreferencesEntry;
-}
