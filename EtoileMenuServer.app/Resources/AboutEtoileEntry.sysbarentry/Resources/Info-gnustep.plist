@@ -1,0 +1,11 @@
+{
+    Authors = (
+	"Saso Kiselkov",
+	"David Chrisnall"
+    );
+    BundleName = AboutEtoileEntry;
+    NOTE = "Automatically generated, do not edit!";
+    NSExecutable = AboutEtoileEntry;
+    NSMainNibFile = "";
+    NSPrincipalClass = AboutEtoileEntry;
+}
